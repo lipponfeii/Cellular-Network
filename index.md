@@ -4,7 +4,7 @@
 * A radio network distributed over land areas called cells, each served by at least one fixed-location transceiver, known as a cell site or base station.
 
 # นิยามจากแหล่งอื่น
-จาก ScienceDirect  
+จาก [ScienceDirect](https://www.sciencedirect.com/topics/engineering/cellular-network)  
 * Cellular networks are defined as mobile-based communication systems that utilize radio antennas to connect devices,
 allowing them to move between “cells” while maintaining communication. These networks enable mobile devices to connect to service providers,
 facilitating data transmission and communication through various cellular technologies like GSM and CDMA.
@@ -39,3 +39,7 @@ facilitating data transmission and communication through various cellular techno
 * แผนที่และนำทาง เช่น Google Maps ใช้ข้อมูลผ่านเครือข่ายเซลลูลาร์เพื่อโหลดแผนที่และดูสภาพจราจรแบบเรียลไทม์
 * เรียกรถและสั่งอาหาร เช่น Grab หรือ LINE MAN ต้องใช้เน็ตทั้งฝั่งผู้ใช้และฝั่งคนขับ
 * คุยต่อเนื่องตอนเดินทาง นั่งรถคุยโทรศัพท์ไปได้ตลอดทางโดยสายไม่หลุด เพราะระบบส่งต่อสัญญาณ (handover) จากเซลล์หนึ่งไปอีกเซลล์หนึ่งอัตโนมัติ ซึ่งตรงกับนิยามที่แปลไปก่อนหน้า
+
+# แหล่งอ้างอิง
+* [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+* [ScienceDirect](https://www.sciencedirect.com/topics/engineering/cellular-network)
