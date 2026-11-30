@@ -1,6 +1,4 @@
-# Sirawan Khanthirak
-
-# Cellular-Network
+**Sirawan Khanthirak**
 
 # คำนิยามจาก CISPP
 * A radio network distributed over land areas called cells, each served by at least one fixed-location transceiver, known as a cell site or base station.
